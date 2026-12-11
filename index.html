@@ -157,8 +157,8 @@ config = {
     autorun : 0,
     PYBUILD : "3.12",
     fb_ar   :  0.45,
-    fb_width : "720",
-    fb_height : "1600"
+    fb_width : "576",
+    fb_height : "1280"
 }
 
 function show_infobox() {
@@ -180,9 +180,8 @@ function show_infobox() {
 
     <title>Real Star Catching</title>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="viewport" content="height=device-height, initial-scale=1.0">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes"/>
 
@@ -236,12 +235,9 @@ function show_infobox() {
             right: 0;
         }
 
-        body {
-            font-family: arial;
-            margin: 0;
-            padding: none;
-            background-color:powderblue;
-        }
+        html, body { width:100%; height:100%; margin:0; padding:0; overflow:hidden; background:#000; }
+        body { font-family:arial; background:#000; }
+        #canvas { width:100vw !important; height:100dvh !important; max-width:100vw; max-height:100dvh; object-fit:fill; }
 
         .topright{
            position:absolute;
